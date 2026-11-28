@@ -212,8 +212,10 @@ The hosted documentation covers Yii 22.0. If it does not match the installed rev
 [![Join our Subreddit](https://img.shields.io/badge/-Join%20our%20Subreddit-FF4500.svg?style=for-the-badge&logo=reddit&logoColor=white&labelColor=000000)](https://www.reddit.com/r/Yii2/)
 [![Join on Telegram](https://img.shields.io/badge/-Join%20on%20Telegram-26A5E4.svg?style=for-the-badge&logo=telegram&logoColor=white&labelColor=000000)](https://t.me/yii_framework_in_english)
 
-## License
+## Credits
 
-Based on [Yii2tech AR Soft Delete](https://github.com/yii2tech/ar-softdelete), originally developed by Paul Klimov.
+Inspired by [`yii2tech/ar-softdelete`](https://github.com/yii2tech/ar-softdelete) by Paul Klimov.
+
+## License
 
 [![License](https://img.shields.io/badge/License-BSD--3--Clause-brightgreen.svg?style=for-the-badge&logo=opensourceinitiative&logoColor=white&labelColor=555555)](LICENSE)
