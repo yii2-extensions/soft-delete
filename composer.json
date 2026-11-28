@@ -14,8 +14,14 @@
         "issues": "https://github.com/yii2-extensions/soft-delete/issues",
         "source": "https://github.com/yii2-extensions/soft-delete"
     },
-    "minimum-stability": "stable",
-    "prefer-stable": true,
+    "authors": [
+        {
+            "name": "Wilmer Arambula",
+            "email": "terabytesoftw@gmail.com",
+            "homepage": "https://github.com/terabytesoftw",
+            "role": "Developer"
+        }
+    ],
     "require": {
         "php": ">=8.3",
         "ext-filter": "*",
@@ -41,6 +47,13 @@
         "psr-4": {
             "yii2\\extensions\\softdelete\\tests\\": "tests"
         }
+    },
+    "provide": {
+        "bower-asset/inputmask": "*",
+        "bower-asset/jquery": "*",
+        "bower-asset/punycode": "*",
+        "bower-asset/yii2-pjax": "*",
+        "bower-asset/bootstrap": "*"
     },
     "extra": {
         "branch-alias": {
@@ -86,11 +99,5 @@
         "static": "Runs static analysis with PHPStan.",
         "tests": "Runs PHPUnit with the sqlite group.",
         "zizmor": "Audits GitHub Actions workflows with zizmor."
-    },
-    "repositories": [
-        {
-            "type": "composer",
-            "url": "https://asset-packagist.org"
-        }
-    ]
+    }
 }

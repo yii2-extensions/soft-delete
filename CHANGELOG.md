@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - chore: remove unnecessary permissions and secrets from security workflow.
 - chore: update workflow configurations for dependency checks and coding standards.
 - docs: simplify the original project credit in the `README.md`.
+- chore: update section `provide` in `composer.json` and rename testsuite in `phpunit.xml.dist`.
 
 ## 0.1.0 November 27, 2026
 
