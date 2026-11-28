@@ -365,7 +365,9 @@ abstract class AbstractSqlIntegrity extends TestCase
             }
         } finally {
             $this->db?->close();
-            Yii::$app = null; // @phpstan-ignore assign.propertyType (The Yii analysis stub prohibits a null application.)
+
+            Yii::$app = null;
+
             parent::tearDown();
         }
     }

@@ -122,7 +122,7 @@ class TestCase extends \PHPUnit\Framework\TestCase
     protected function tearDown(): void
     {
         // Yii resets this process-wide global between isolated applications.
-        Yii::$app = null; // @phpstan-ignore assign.propertyType (The Yii static-analysis stub prohibits a null application.)
+        Yii::$app = null;
 
         parent::tearDown();
     }
