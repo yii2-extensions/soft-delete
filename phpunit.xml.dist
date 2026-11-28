@@ -11,7 +11,7 @@
   stopOnFailure="false"
 >
   <testsuites>
-    <testsuite name="Yii2Extensions-soft-delete">
+    <testsuite name="SoftDelete">
       <directory>tests</directory>
     </testsuite>
   </testsuites>
