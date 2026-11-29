@@ -47,13 +47,6 @@
             "yii2\\extensions\\softdelete\\tests\\": "tests"
         }
     },
-    "provide": {
-        "bower-asset/inputmask": "*",
-        "bower-asset/jquery": "*",
-        "bower-asset/punycode": "*",
-        "bower-asset/yii2-pjax": "*",
-        "bower-asset/bootstrap": "*"
-    },
     "extra": {
         "branch-alias": {
             "dev-main": "0.2.x-dev"
@@ -98,5 +91,11 @@
         "static": "Runs static analysis with PHPStan.",
         "tests": "Runs PHPUnit with the sqlite group.",
         "zizmor": "Audits GitHub Actions workflows with zizmor."
-    }
+    },
+    "repositories": [
+        {
+            "type": "composer",
+            "url": "https://asset-packagist.org"
+        }
+    ]
 }
